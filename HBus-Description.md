@@ -15,6 +15,16 @@
 - RxDataSource
 - SnapKit
 
+오픈 API 출처 
+---
+### 공공 데이터 포털
+
+* [경기도 버스노선 조회](https://www.data.go.kr/data/15080662/openapi.do)
+
+* [경기도 버스도착정보 조회](https://www.data.go.kr/data/15080346/openapi.do)
+
+* [경기도 버스위치정보 조회](https://www.data.go.kr/data/15080648/openapi.do)
+
 앱 설명
 -----
 ### BusRouteViewController
